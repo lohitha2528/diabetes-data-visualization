@@ -1,0 +1,7 @@
+=== DATA SOURCES ===
+1. Dataset Name:custom_multi_year_diabetes_dataset
+   - URL: https://www.kaggle.com/c/custom_multi_year_diabetes_dataset/data
+=== AI ASSISTANCE & TOOLS ===
+1. Tool Name: Gemini (Google AI)
+   - Usage: Utilized as a coding and brainstorming assistant to help structure the project code, write preprocessing functions, and troubleshoot syntax errors.
+- Scope: Assisted with writing and refining the python scripts located in the code/ directory.
